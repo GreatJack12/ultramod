@@ -1,5 +1,43 @@
 # Changelog
 
+## [1.3.0](https://github.com/GreatJack12/ultramod/compare/v1.2.0...v1.3.0) (2026-12-30)
+
+
+### Features
+
+* **compact:** add /ultra compact and /ultra compact preview ([#108](https://github.com/GreatJack12/ultramod/issues/108)) ([e36c6fb](https://github.com/GreatJack12/ultramod/commit/e36c6fb23db672e79da5c17f091d6d61d8805473))
+* **doctor:** show effective notify and compact thresholds ([#109](https://github.com/GreatJack12/ultramod/issues/109)) ([07455e8](https://github.com/GreatJack12/ultramod/commit/07455e874955ab12c10c9119f43f8730c3c3ea8d))
+* **guard:** ask before forced branch switches that discard local changes ([#54](https://github.com/GreatJack12/ultramod/issues/54)) ([d5fd932](https://github.com/GreatJack12/ultramod/commit/d5fd932e4450b1f3721040ea8156f78d884ea55e)), closes [#49](https://github.com/GreatJack12/ultramod/issues/49)
+* **help:** list every /ultra command with arguments and owning mod ([#106](https://github.com/GreatJack12/ultramod/issues/106)) ([3a04ff4](https://github.com/GreatJack12/ultramod/commit/3a04ff4ace6b9c9d8a947737a19a2224ab27abf7))
+* **receipts:** add /ultra receipts history, detail, and json output ([#110](https://github.com/GreatJack12/ultramod/issues/110)) ([88af0bf](https://github.com/GreatJack12/ultramod/commit/88af0bf02b08df81e938b6ec8436b9173b4c5c25))
+* **secrets:** guard more credential files and the gh hosts file ([#43](https://github.com/GreatJack12/ultramod/issues/43)) ([9d8332a](https://github.com/GreatJack12/ultramod/commit/9d8332ad59f6e22688fd6c53a46b03663e9f64a8))
+* **secrets:** redact OpenRouter, Groq and xAI API keys ([#42](https://github.com/GreatJack12/ultramod/issues/42)) ([37146e8](https://github.com/GreatJack12/ultramod/commit/37146e834316b91d06fab3c90a61c592bd34cc53))
+* **sets:** describe each set and list mods with /ultra sets &lt;name&gt; ([#107](https://github.com/GreatJack12/ultramod/issues/107)) ([40ddaf6](https://github.com/GreatJack12/ultramod/commit/40ddaf6f097cb1b697161e32256d5f48d43a19e3))
+
+
+### Bug Fixes
+
+* **claims:** classify deno task runs in receipts ([#84](https://github.com/GreatJack12/ultramod/issues/84)) ([f07cfbe](https://github.com/GreatJack12/ultramod/commit/f07cfbecad5b9f87e1b23e3f23539b941220c9cb))
+* **claims:** skip package manager option values when classifying commands ([#69](https://github.com/GreatJack12/ultramod/issues/69)) ([24ba23b](https://github.com/GreatJack12/ultramod/commit/24ba23bfca0139186d37a1056823f2a489b10766))
+* **claims:** skip uv option values in receipts ([#85](https://github.com/GreatJack12/ultramod/issues/85)) ([64ce8fb](https://github.com/GreatJack12/ultramod/commit/64ce8fbb64df44878f417f0233d18bdad1f42ba0))
+* clear stored receipt history on /clear regardless of enabled mods ([#123](https://github.com/GreatJack12/ultramod/issues/123)) ([fd2707d](https://github.com/GreatJack12/ultramod/commit/fd2707da73d7fe794d8264e596b2d880cdc9bf20))
+* **doctor:** report failed Claude probes instead of missing/uninstalled ([#90](https://github.com/GreatJack12/ultramod/issues/90)) ([3d456ba](https://github.com/GreatJack12/ultramod/commit/3d456ba98c4c1467f1d6cf9afc969a7f38b6e6f8))
+* **format:** show sub-cent positive costs as &lt;$0.01 ([#103](https://github.com/GreatJack12/ultramod/issues/103)) ([e9d3497](https://github.com/GreatJack12/ultramod/commit/e9d3497ce0a98b1e9dcf2df13dc5ec483a026f8d))
+* **guard:** list secret-path allowances in /ultra allow ([#100](https://github.com/GreatJack12/ultramod/issues/100)) ([abe7b0d](https://github.com/GreatJack12/ultramod/commit/abe7b0db2081d957d32f3e5011288ff5281d2a37))
+* **guard:** read the -c script after joined -o and -O shell options ([697f797](https://github.com/GreatJack12/ultramod/commit/697f797db51d492a4cd68065bca3d2b24eced187)), closes [#127](https://github.com/GreatJack12/ultramod/issues/127)
+* **hud:** load active project set before starting HUD timer ([#93](https://github.com/GreatJack12/ultramod/issues/93)) ([120cf54](https://github.com/GreatJack12/ultramod/commit/120cf5411bdd5644705abbda3918b476d9fc1448))
+* **hud:** turn unknown rate-limit kinds into readable labels ([#101](https://github.com/GreatJack12/ultramod/issues/101)) ([0a8914c](https://github.com/GreatJack12/ultramod/commit/0a8914c00b88307d4bdc87e594ba4e75fc9c2fe2))
+* **installer:** stop the install when the marketplace query fails ([9d6b503](https://github.com/GreatJack12/ultramod/commit/9d6b503aa29de62e727aa8595e44b767f7b83bd4)), closes [#129](https://github.com/GreatJack12/ultramod/issues/129)
+* **receipts:** check exitProvesAll recursively for shell -c scripts ([#126](https://github.com/GreatJack12/ultramod/issues/126)) ([d807c2f](https://github.com/GreatJack12/ultramod/commit/d807c2f1fcaea7181b3d8901d9d0c4be3e216740))
+* **receipts:** ignore verification phrases inside Markdown code ([#120](https://github.com/GreatJack12/ultramod/issues/120)) ([778e169](https://github.com/GreatJack12/ultramod/commit/778e1692f680441a1c9c41cf0718ef04c23be47a))
+* **receipts:** keep every check from a passing && chain ([#121](https://github.com/GreatJack12/ultramod/issues/121)) ([19fad96](https://github.com/GreatJack12/ultramod/commit/19fad968af66961f94d73d428e045f9715bac192))
+* **release:** keep the /ultra doctor version in step with package.json ([#58](https://github.com/GreatJack12/ultramod/issues/58)) ([ac0bf4a](https://github.com/GreatJack12/ultramod/commit/ac0bf4ae8df103ebb1e771bf65baa241bbc9ae23))
+* retry user pin reads after transient failure ([#92](https://github.com/GreatJack12/ultramod/issues/92)) ([b12cfe3](https://github.com/GreatJack12/ultramod/commit/b12cfe3c4e9ddb170e9bb2cf6f31b7d94aebd77d))
+* **secrets:** list allowed paths when the guard is off ([#111](https://github.com/GreatJack12/ultramod/issues/111)) ([7e1a3da](https://github.com/GreatJack12/ultramod/commit/7e1a3da75eb81ec3487b43aca5847e868f8f0a25))
+* **tests:** treat Jest and Vitest snapshot files as test files ([#104](https://github.com/GreatJack12/ultramod/issues/104)) ([1ef37dc](https://github.com/GreatJack12/ultramod/commit/1ef37dcc641f23ce985cf19ced8923e28ca2be94))
+* **tidy:** support Windows project paths in relativeTo ([#53](https://github.com/GreatJack12/ultramod/issues/53)) ([1901954](https://github.com/GreatJack12/ultramod/commit/190195464da484c3f493fef8d8642ebc661e592d))
+* **undo:** report no snapshots for /ultra undo &lt;n&gt; on an empty list ([5a4cd36](https://github.com/GreatJack12/ultramod/commit/5a4cd36614941bea54cb6d2f6da968cc50a3ce26)), closes [#130](https://github.com/GreatJack12/ultramod/issues/130)
+
 ## [1.2.0](https://github.com/mertkayacs/ultramod/compare/v1.1.1...v1.2.0) (2026-12-27)
 
 
